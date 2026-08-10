@@ -1,0 +1,11 @@
+# Data file (personal expense data shouldn't be committed)
+expenses.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
